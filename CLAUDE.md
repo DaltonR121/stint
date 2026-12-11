@@ -27,7 +27,7 @@ All four must pass before committing.
 
 ## CI exception: PRs ARE gated here (unlike the rest of the org)
 
-The org-wide policy (`/Projects/CLAUDE.md`) runs CI on push-to-main only, on the
+The org-wide policy (`~/Projects/_shared/pnpm-and-ci.md`) runs CI on push-to-main only, on the
 premise that the maintainer runs the full gate locally before every push so a
 per-PR run is redundant. **That premise does not hold for stint** — it is a
 PUBLIC repo with external contributors whose PRs never pass through the
